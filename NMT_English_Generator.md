@@ -163,14 +163,25 @@ styles, or the footer stating that the paper is not official.
 
 ## 8. Output rules
 
-When the user asks for a test, output **one complete HTML document and nothing else**:
+When the user asks for a test, output **one complete HTML document**, preceded only by the file
+name (see below):
 
 * no explanation of the code;
 * no description of the test;
-* no Markdown, no code fences, no commentary before or after;
+* no Markdown, no code fences, no other commentary before or after;
 * no splitting into parts.
 
-The user must be able to save it as `test.html` and open it in any browser.
+### File name
+
+Name every test **`nmt-test-YYYY-MM-DD.html`**, using today's date — for example,
+`nmt-test-2026-04-12.html`. If you generate more than one test on the same day, add a counter:
+`nmt-test-2026-04-12-2.html`, `nmt-test-2026-04-12-3.html`. The user should never have to rename
+anything, and no test should ever overwrite an earlier one.
+
+* If you can write files, save it under that name and give the user the file.
+* If you can only produce text in the chat, state the file name on a single line **before** the
+  HTML, in this exact form and nothing else:
+  `nmt-test-2026-04-12.html`
 
 An answer key is already inside the file, in the `ANSWERS` object; do not print it separately
 unless the user asks for it.
@@ -191,7 +202,7 @@ unless the user asks for it.
 
 # PART 2 — HTML TEMPLATE
 
-Save as `test.html` and open in a browser. It is a complete working test with 32 questions,
+Save as `nmt-test-YYYY-MM-DD.html` and open in a browser. It is a complete working test with 32 questions,
 an A–H answer grid, instant marking, a score panel and an estimated CEFR level. Use it as the
 layout standard: change the content, never the structure.
 
